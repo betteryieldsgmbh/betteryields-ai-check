@@ -10,5 +10,12 @@
   "homepage": "https://www.myaisen.com",
   "repository": "https://github.com/betteryieldsgmbh/betteryields-ai-check",
   "license": "MIT",
-  "keywords": ["verification", "hallucination", "documents", "audit", "quality-gate"]
+  "keywords": [
+    "verification",
+    "hallucination",
+    "documents",
+    "audit",
+    "quality-gate"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
