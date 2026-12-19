@@ -1,0 +1,35 @@
+name: Publish aisen to the MCP Registry
+
+# aisen is a remote MCP server (https://www.myaisen.com/mcp); the registry only keeps its
+# metadata in mcp-registry/server.json. Owner decision 19.12.2026: publish it.
+# A new version of server.json on main publishes again; bump "version" for every change.
+on:
+  push:
+    branches: [main]
+    paths: ["mcp-registry/server.json"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      id-token: write # GitHub OIDC grants the namespace io.github.betteryieldsgmbh/*
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check the server address answers
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://www.myaisen.com/mcp)
+          echo "https://www.myaisen.com/mcp -> $code"
+          case "$code" in 200|401|405|406) ;; *) exit 1 ;; esac
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Sign in with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        working-directory: mcp-registry
+        run: ../mcp-publisher publish
+      - name: Show the entry
+        run: curl -s "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.betteryieldsgmbh/aisen"
