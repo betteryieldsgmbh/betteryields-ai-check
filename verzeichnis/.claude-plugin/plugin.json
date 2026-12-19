@@ -1,0 +1,21 @@
+{
+  "name": "betteryields-ai-check",
+  "version": "23.1.0",
+  "description": "Four skills that make AI answers checkable: every claim about a document is checked against the document quote by quote, every number carries its source, nothing from the conversation is left out, and every hand-over names what was checked. Instructions only, no scripts.",
+  "author": {
+    "name": "Betteryields GmbH",
+    "email": "info@betteryields.ai",
+    "url": "https://www.betteryields.ai"
+  },
+  "homepage": "https://www.myaisen.com",
+  "repository": "https://github.com/betteryieldsgmbh/betteryields-ai-check",
+  "license": "MIT",
+  "keywords": [
+    "verification",
+    "hallucination",
+    "documents",
+    "audit",
+    "quality-gate"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
