@@ -4,9 +4,7 @@ description: Check that an answer about an uploaded document is anchored in that
 license: MIT
 metadata:
   author: betteryields GmbH
-  version: "23.1.0"
-  homepage: https://www.myaisen.com
-  source: https://github.com/betteryieldsgmbh/betteryields-ai-check
+  version: "23.2.0"
 ---
 
 # betteryields AI-Check (directory edition)
@@ -20,8 +18,7 @@ give a verdict that the person can verify without trusting you.
 This edition holds instructions only. You do the check with your own reading
 tools. Say so in every report: "Manual check by the assistant, not the
 deterministic betteryields checker." The deterministic checker with SHA-256
-checksums is described at
-https://github.com/betteryieldsgmbh/betteryields-ai-check.
+checksums is the full edition named in the README of this plugin.
 
 ## The one rule that cannot be bent
 

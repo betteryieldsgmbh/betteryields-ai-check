@@ -5,8 +5,6 @@ license: MIT
 metadata:
   author: betteryields GmbH
   version: "1.0.0"
-  homepage: https://www.myaisen.com
-  source: https://github.com/betteryieldsgmbh/betteryields-ai-check
 ---
 
 # Show your work: der Werkstattbericht für KI
@@ -91,4 +89,4 @@ lief, kann nur ein Leser mit Zugriff nachvollziehen. Aber die Form zwingt die
 Sitzung, Gegenstand und Skala hinzuschreiben; ein hingeschriebener falscher
 Gegenstand ist eine sichtbare Lüge, kein Versehen mehr.
 
-In dieser Verzeichnis-Fassung ist der Skill eine reine Anweisung, ohne Hook und ohne Skript. Die volle Fassung mit Stop-Hook, der eine Antwort ohne die Marken ablehnt, liegt in der Wurzel von https://github.com/betteryieldsgmbh/betteryields-ai-check.
+In dieser Verzeichnis-Fassung ist der Skill eine reine Anweisung, ohne automatische Durchsetzung. Ob die Marken dastehen, prüft der Leser.

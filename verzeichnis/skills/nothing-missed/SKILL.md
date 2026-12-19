@@ -5,8 +5,6 @@ license: MIT
 metadata:
   author: betteryields GmbH
   version: "1.7.0"
-  homepage: https://www.myaisen.com
-  source: https://github.com/betteryieldsgmbh/betteryields-ai-check
 ---
 
 # Nothing missed: kein Dokument aus dem Gedächtnis
@@ -119,4 +117,4 @@ Sprache sein; geprüft wird nur, dass die Marken dastehen.
 
 ## Was dieser Skill NICHT ersetzt
 
-Er ist eine Anweisung, und Anweisungen sind genau das, was am 29.08. versagt hat -- die Hausregeln standen die ganze Zeit da. In dieser Verzeichnis-Fassung ist der Skill eine reine Anweisung, ohne Hook und ohne Skript. Die volle Fassung mit Stop-Hook, der eine Antwort ohne die Marken ablehnt, liegt in der Wurzel von https://github.com/betteryieldsgmbh/betteryields-ai-check.
+Er ist eine Anweisung, und Anweisungen sind genau das, was am 29.08. versagt hat -- die Hausregeln standen die ganze Zeit da. In dieser Verzeichnis-Fassung ist der Skill eine reine Anweisung, ohne automatische Durchsetzung. Ob die Marken dastehen, prüft der Leser.
