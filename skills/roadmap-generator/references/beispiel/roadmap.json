@@ -1,0 +1,16 @@
+{
+  "project": "Beispielprojekt Bestellportal",
+  "lang": "de",
+  "rows": [
+    {"id": "R1", "task": "Export als PDF", "due": "2026-12-18 18:00", "pct": 100, "done": true, "proof": "runs/8812.log:3"},
+    {"id": "R2", "task": "Suche nach Bestellnummer", "due": "2026-12-19 12:00", "pct": 100, "done": true, "proof": "tests/test_suche.py"},
+    {"id": "R3", "task": "Datenimport aus CSV", "due": "2026-12-21 12:00", "pct": 100, "done": true, "proof": "tests/test_import.py"},
+    {"id": "R4", "task": "Anmeldung per SSO", "due": "2026-12-18 12:00", "pct": 70, "reason": "verzug/sso.md"},
+    {"id": "R5", "task": "Druckansicht", "due": "2026-12-22 18:00", "pct": 40},
+    {"id": "R6", "task": "Hilfe-Seite", "due": "2026-12-23 12:00", "pct": null, "proof": "docs/hilfe.md:1"}
+  ],
+  "open": ["Farbe der Kopfzeile"],
+  "in_progress": ["R5 Druckansicht"],
+  "approve": ["Entwurf Hilfe-Seite (docs/hilfe.md)"],
+  "answer": "Die SSO-Anmeldung kommt am 22.12., Grund in verzug/sso.md."
+}

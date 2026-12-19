@@ -24,7 +24,7 @@ import zipfile
 from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
-SKILLS = ("source-required", "nothing-missed", "show-your-work")
+SKILLS = ("source-required", "nothing-missed", "show-your-work", "roadmap-generator")
 _VERSION = re.compile(r'^\s*version:\s*"?([0-9][0-9.]*)"?\s*$', re.MULTILINE)
 
 
