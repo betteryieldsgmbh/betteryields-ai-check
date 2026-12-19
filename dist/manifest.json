@@ -17,6 +17,12 @@
       "version": "1.0.0",
       "sha256": "8dd940bc0974076d34c50c9b53cb526de3b4cea424f038340d8fafc9241589b9",
       "bytes": 28023
+    },
+    "roadmap-generator": {
+      "artifact": "roadmap-generator.skill",
+      "version": "1.0.0",
+      "sha256": "056ada1be6f54a5e2d3644b30ca06a14e7dbceaa183092302293cb7db78f9140",
+      "bytes": 29920
     }
   }
 }

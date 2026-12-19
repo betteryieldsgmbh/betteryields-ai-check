@@ -8,8 +8,9 @@ Three free skills that make AI answers checkable. Deutsche Fassung weiter unten.
 | **source-required** | No number without its source: every claim is marked as measured, judgement or unverified; works in any language via the `[QC]` evidence block | [`skills/source-required`](skills/source-required) |
 | **nothing-missed** | No document from memory: intake list from the conversation first, hand-over with a reference per item (`INTAKE:` / `REF:`) | [`skills/nothing-missed`](skills/nothing-missed) |
 | **show-your-work** | The workshop report for AI: every hand-over names the exact object delivered, the check that ran on that same object and the full scale of the result (`[SHIPPED]` block) | [`skills/show-your-work`](skills/show-your-work) |
+| **roadmap-generator** | The roadmap that proves itself: a row counts as done only with a proof in the project folder, every missed deadline carries a reason, every round gets a new address (`[ROADMAP]` block) | [`skills/roadmap-generator`](skills/roadmap-generator) |
 
-All four run with Claude; source-required, nothing-missed and show-your-work also ship paste-in
+All five run with Claude; source-required, nothing-missed, show-your-work and roadmap-generator also ship paste-in
 variants for ChatGPT, GitHub Copilot and Gemini (see `references/wohin.md` in each
 folder). The sections below describe the ai-checker in detail.
 
@@ -98,7 +99,7 @@ Aktuelle Ausgabe: Kit 23.0, Prüfprogramm 4.12.
 
 MIT, siehe [LICENSE](LICENSE).
 
-## Work-discipline skills: source-required, nothing-missed and show-your-work
+## Work-discipline skills: source-required, nothing-missed, show-your-work and roadmap-generator
 
 Two further skills ship in `skills/`, usable with any assistant:
 
@@ -112,6 +113,12 @@ Two further skills ship in `skills/`, usable with any assistant:
 - **nothing-missed** -- no document from memory: pull the numbered intake
   list from the conversation first, write against it, hand over with a
   per-item reference (`INTAKE:` / `REF:` in any language).
+- **roadmap-generator** -- the roadmap that proves itself: `scripts/roadmap.py`
+  builds the project roadmap from `roadmap.json` in the project folder; a row
+  counts as done only when its proof (run log with `[OK]`, test file,
+  `file:line`) holds, a missed deadline needs a reason file, and every round
+  is written under a new address. Example folder: `references/beispiel/`,
+  tests: `python3 -m unittest tools/test_roadmap_generator.py`.
 
 Each folder is ready for the claude.ai skill upload (zip the folder, one
 top-level directory with `SKILL.md` inside). `references/wohin.md` in each
