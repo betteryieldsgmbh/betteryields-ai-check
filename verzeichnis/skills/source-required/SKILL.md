@@ -5,8 +5,6 @@ license: MIT
 metadata:
   author: betteryields GmbH
   version: "1.7.1"
-  homepage: https://www.myaisen.com
-  source: https://github.com/betteryieldsgmbh/betteryields-ai-check
 ---
 
 # Source required: keine Zahl ohne ihre Quelle
@@ -76,8 +74,8 @@ strukturell prüfen kann, egal in welcher Sprache die Prosa drumherum steht.
 CLAIM: tests/test_app.py has 32 tests | MARK: MEASURED | SRC: tests/test_app.py
 CLAIM: approach B is the better one | MARK: JUDGEMENT
 CLAIM: CI is probably green | MARK: UNVERIFIED
-DENIAL: cannot reach the registry | TRIED: curl -sS registry.example, refused with 403
-ABSENT: no install guide exists | SEARCHED: all branches of both repos
+DENIAL: cannot reach the registry | TRIED: request to the registry, refused with 403
+ABSENT: no setup guide exists | SEARCHED: all branches of both repos
 HANDOFF: owner must click the consent screen | TRIED: API create rejected with admin_required
 DEPLOYED: report page is live | VERIFIED: opened the URL, table renders with data
 [/QC]
@@ -112,4 +110,4 @@ Er ist eine Anweisung. Er prüft nicht, ob der Wert richtig gerechnet ist --
 nur, ob eine Quelle dasteht und ob sie auflöst. Das Rechnen bleibt prüfbar
 durch den Owner und durch eine zweite Stimme.
 
-In dieser Verzeichnis-Fassung ist der Skill eine reine Anweisung, ohne Hook und ohne Skript. Die volle Fassung mit Stop-Hook, der eine Antwort ohne die Marken ablehnt, liegt in der Wurzel von https://github.com/betteryieldsgmbh/betteryields-ai-check.
+In dieser Verzeichnis-Fassung ist der Skill eine reine Anweisung, ohne automatische Durchsetzung. Ob die Marken dastehen, prüft der Leser.

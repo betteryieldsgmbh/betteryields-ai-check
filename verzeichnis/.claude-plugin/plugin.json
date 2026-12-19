@@ -1,6 +1,6 @@
 {
   "name": "betteryields-ai-check",
-  "version": "23.1.0",
+  "version": "23.2.0",
   "description": "Four skills that make AI answers checkable: every claim about a document is checked against the document quote by quote, every number carries its source, nothing from the conversation is left out, and every hand-over names what was checked. Instructions only, no scripts.",
   "author": {
     "name": "Betteryields GmbH",
