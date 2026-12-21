@@ -26,6 +26,17 @@ the script does the judging.
 Works on docx, pdf, xlsx and pptx. Needs Python 3.11 or newer and nothing else.
 Everything runs locally; no file leaves the machine.
 
+## Install in Gemini CLI
+
+The repository is a Gemini CLI extension (`gemini-extension.json` in the root). It brings the
+five skills from `skills/` and connects the aisen server for your own engineering data:
+
+```
+gemini extensions install https://github.com/betteryieldsgmbh/betteryields-ai-check
+```
+
+To sign in to aisen, run `/mcp auth aisen` in Gemini CLI. Without an aisen account the skills still work.
+
 ## Install in Claude Code
 
 ```
