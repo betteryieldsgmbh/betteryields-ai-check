@@ -1,6 +1,6 @@
 # betteryields AI-Check
 
-Three free skills that make AI answers checkable. Deutsche Fassung weiter unten.
+Five free skills that make AI answers checkable. Deutsche Fassung weiter unten.
 
 | Skill | What it enforces | Folder |
 |---|---|---|
@@ -53,15 +53,13 @@ account the skills still work.
 ## Install in Antigravity
 
 The repository is also an Antigravity plugin (`.antigravity-plugin/plugin.json`). It brings the five
-skills from `skills/` and connects the aisen server from `mcp_config.json`. Clone it and install the folder:
+skills from `skills/` and connects the aisen server from `mcp_config.json`:
 
 ```
-git clone https://github.com/betteryieldsgmbh/betteryields-ai-check
-agy plugin validate --strict ./betteryields-ai-check
-agy plugin install ./betteryields-ai-check
+agy plugin install https://github.com/betteryieldsgmbh/betteryields-ai-check
 ```
 
-Without an aisen account the skills still work.
+To sign in to aisen, run `/mcp` in the Antigravity CLI, select aisen and choose Authenticate. Without an aisen account the skills still work.
 
 ## Install in Claude Code
 
