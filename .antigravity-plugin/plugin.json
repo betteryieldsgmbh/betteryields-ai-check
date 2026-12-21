@@ -1,0 +1,26 @@
+{
+  "name": "betteryields-ai-check",
+  "displayName": "betteryields AI-Check with aisen",
+  "version": "1.0.0",
+  "description": "Checkable AI answers: five skills that tie every number and quote to its source, plus the aisen server for your own engineering data (measurements, machine runs, experiments) with sources.",
+  "logo": "assets/antigravity-logo.png",
+  "suggestedPrompts": [
+    "Which batch in my measurement data has the worst result?",
+    "List my machine runs and name the outliers.",
+    "Check this answer against the attached document, quote by quote."
+  ],
+  "author": {
+    "name": "Betteryields GmbH",
+    "url": "https://www.betteryields.ai"
+  },
+  "homepage": "https://www.myaisen.com",
+  "repository": "https://github.com/betteryieldsgmbh/betteryields-ai-check",
+  "license": "MIT",
+  "keywords": [
+    "verification",
+    "sources",
+    "engineering-data",
+    "manufacturing",
+    "mcp"
+  ]
+}
