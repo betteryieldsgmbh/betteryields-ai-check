@@ -35,7 +35,7 @@ five skills from `skills/` and connects the aisen server for your own engineerin
 gemini extensions install https://github.com/betteryieldsgmbh/betteryields-ai-check
 ```
 
-On first use of an aisen tool, Gemini CLI opens the aisen sign-in in the browser.
+To sign in to aisen, run `/mcp auth aisen` in Gemini CLI. Without an aisen account the skills still work.
 
 ## Install in Claude Code
 
