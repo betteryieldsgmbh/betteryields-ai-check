@@ -37,6 +37,19 @@ gemini extensions install https://github.com/betteryieldsgmbh/betteryields-ai-ch
 
 To sign in to aisen, run `/mcp auth aisen` in Gemini CLI. Without an aisen account the skills still work.
 
+## Install in Grok Build (formerly Cursor)
+
+The repository is also a Grok Build plugin (`.cursor-plugin/plugin.json`). It brings the five
+skills from `skills/` and connects the aisen server from `mcp.json` (`https://www.myaisen.com/mcp`).
+Install it from the plugin marketplace, or add the server by hand in `~/.cursor/mcp.json`:
+
+```
+{"mcpServers": {"aisen": {"url": "https://www.myaisen.com/mcp"}}}
+```
+
+Then open Customize, switch aisen on and sign in with your aisen account. Without an aisen
+account the skills still work.
+
 ## Install in Claude Code
 
 ```
