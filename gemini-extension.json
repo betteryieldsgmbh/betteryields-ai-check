@@ -1,0 +1,10 @@
+{
+  "name": "betteryields-ai-check",
+  "version": "1.0.0",
+  "description": "Checkable AI answers: four skills that tie every number and quote to its source, plus the aisen server for your own engineering data (measurements, machine runs, experiments) with sources.",
+  "mcpServers": {
+    "aisen": {
+      "httpUrl": "https://www.myaisen.com/mcp"
+    }
+  }
+}
